@@ -1,0 +1,8 @@
+# Compiled binary
+TiKV
+TiKV.exe
+
+# IDE files
+.idea/
+.vscode/
+*.swp
